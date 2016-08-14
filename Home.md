@@ -25,6 +25,17 @@ The file _test.fasta_ provides one simple example. It corresponds to the sequenc
 
 `python polymorph.py -i test.fasta -l 500`
 
+which should provide the output:
 
+`Number of sequences              : 5`
+`Length                           : 500`
+`Number of segregating sites (s)  : 16`
+`average number of mismatches     : 7.9`
+`nucleotide polymorphism (s*)     : 0.032`
+`Nucleotide diversity (Pi)        : 0.0158`
+`Theta (estimated from S)         : 7.67999664008`
+`Theta (estimated from S*)        : 0.0153599932802`
+`Theta(PI)-Theta(S)               : 0.220003359924`
+`Tajima'sD                        : 0.210009418537`
 
  
